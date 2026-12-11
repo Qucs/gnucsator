@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -7,7 +6,7 @@ M d g s b mypmos l=l w=w m=1 temp=temp
 .SP:SPTC1 Type= ... p="1e10" Points="2" Noise="no" NoiseIP="1" NoiseOP="2" s
                                         ^ ? what's this (incomplete)?
 Gnucap   System status
-iterations: op=3, dc=0, tran=0, fourier=0, total=7
+iterations: op=3, dc=0, tran=0, fourier=0, total=14
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=3, subckt=3, model=0, total=6
@@ -53,6 +52,6 @@ dctran density=66.7%, ac density=66.7%
  0.6+j0.
  0.6+j0.
 </dep>
-#Freq                      vr(_net0)                 vr(_net1)                 vr(_net2)                 vi(_net0)                 vi(_net1)                 vi(_net2)                
- 10.                       13.333333330746324207     42.163702133195615218     159.99999994412064552     0.                        0.                        0.                       
- 10.E+9                    13.333333330746324207     42.163702133195615218     159.99999994412064552     0.                        0.                        0.                       
+#Freq                      vr(_net0)                 vr(_net1)                 vr(_net2)                 vi(_net0)                 vi(_net1)                 vi(_net2)                 vr(_net0)                 vr(_net1)                 vr(_net2)                 vi(_net0)                 vi(_net1)                 vi(_net2)                
+ 10.                       13.333333330746324207     42.163702133195615218     159.99999994412064552     0.                        0.                        0.                        13.333333330746324207     42.163702133195615218     159.99999994412064552     0.                        0.                        0.                       
+ 10.E+9                    13.333333330746324207     42.163702133195615218     159.99999994412064552     0.                        0.                        0.                        13.333333330746324207     42.163702133195615218     159.99999994412064552     0.                        0.                        0.                       

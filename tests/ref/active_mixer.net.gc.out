@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -122,13 +121,174 @@ parameter pos.Vt-neg.Vt not specified, using default
 parameter pos.Vt-neg.Vt value is "NOT_INPUT"
 parameter pos.Vt-neg.Vt not specified, using default
 parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
+parameter pos.Vt-neg.Vt not specified, using default
+parameter pos.Vt-neg.Vt value is "NOT_INPUT"
 Gnucap   System status
-iterations: op=0, dc=10, tran=575, fourier=0, total=641
-transient timesteps: accepted=56, rejected=1, total=57
+iterations: op=0, dc=10, tran=575, fourier=0, total=1322
+transient timesteps: accepted=112, rejected=2, total=114
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=9, subckt=1, model=0, total=10
 dctran density=56.0%, ac density=56.0%
 
+<indep _net0.V 1>
+ 0.7505094
+</indep>
+<indep _net1.V 1>
+ 9.168043
+</indep>
+<indep _net2.V 1>
+ 9.900496
+</indep>
+<indep _net3.V 1>
+ 9.900496
+</indep>
+<indep _net4.V 1>
+ 10.
+</indep>
+<indep _net5.V 1>
+ 0.
+</indep>
+<indep _net6.V 1>
+ 0.
+</indep>
+<indep neg.V 1>
+ 9.701491
+</indep>
+<indep pos.V 1>
+ 9.701491
+</indep>
 <indep _net0.V 1>
  0.7505094
 </indep>
@@ -214,6 +374,528 @@ dctran density=56.0%, ac density=56.0%
  980.5424E-6
  0.001
 </indep>
+<dep _net0.Vt time>
+ 0.7505094
+ 0.7513089
+ 0.7520814
+ 0.7534346
+ 0.7544287
+ 0.7553565
+ 0.7562165
+ 0.7570072
+ 0.7577278
+ 0.7583774
+ 0.7589556
+ 0.7593872
+ 0.7597678
+ 0.7600971
+ 0.7606081
+ 0.76086
+ 0.760983
+ 0.7609772
+ 0.7608425
+ 0.760579
+ 0.7601866
+ 0.7596655
+ 0.759016
+ 0.7582384
+ 0.7573336
+ 0.7563031
+ 0.7551488
+ 0.7538741
+ 0.7524837
+ 0.7509842
+ 0.7493849
+ 0.7476985
+ 0.7459419
+ 0.7441373
+ 0.7423133
+ 0.7405057
+ 0.7387581
+ 0.7371213
+ 0.7356526
+ 0.7344117
+ 0.7334565
+ 0.7328364
+ 0.7325862
+ 0.7327204
+ 0.7332311
+ 0.7340894
+ 0.7352496
+ 0.7366556
+ 0.7382476
+ 0.7399674
+ 0.7417617
+ 0.7435849
+ 0.7453987
+ 0.7471724
+ 0.7488821
+ 0.7505094
+</dep>
+<dep _net1.Vt time>
+ 9.168043
+ 9.234151
+ 9.239439
+ 9.195536
+ 9.149939
+ 9.159542
+ 9.137295
+ 9.096992
+ 9.087688
+ 9.079714
+ 9.049466
+ 9.04548
+ 9.032575
+ 9.026962
+ 9.030443
+ 9.002157
+ 8.986121
+ 8.98895
+ 9.002035
+ 9.111604
+ 9.022619
+ 9.031481
+ 9.044626
+ 9.083539
+ 9.089817
+ 9.133442
+ 9.160545
+ 9.163861
+ 9.232525
+ 9.216285
+ 9.281576
+ 9.319562
+ 9.210644
+ 9.381287
+ 9.313179
+ 9.348462
+ 9.427258
+ 9.221906
+ 9.440089
+ 9.375405
+ 9.33745
+ 9.462552
+ 9.264549
+ 9.432247
+ 9.408622
+ 9.296856
+ 9.456614
+ 9.29228
+ 9.389244
+ 9.40473
+ 9.230726
+ 9.388665
+ 9.294584
+ 9.303338
+ 9.303311
+ 9.168043
+</dep>
+<dep _net2.Vt time>
+ 9.900496
+ 9.985476
+ 9.991727
+ 9.94908
+ 9.808247
+ 9.468128
+ 9.444318
+ 9.752642
+ 9.845645
+ 9.838479
+ 9.808648
+ 9.718232
+ 9.38799
+ 9.293074
+ 9.789414
+ 9.763453
+ 9.747373
+ 9.441357
+ 9.288781
+ 9.845607
+ 9.783207
+ 9.791433
+ 9.566007
+ 9.347947
+ 9.747273
+ 9.89002
+ 9.915906
+ 9.75774
+ 9.485633
+ 9.786167
+ 10.031
+ 10.06731
+ 9.87784
+ 9.634879
+ 9.797955
+ 10.08884
+ 10.16592
+ 9.944435
+ 9.708381
+ 9.783344
+ 10.07078
+ 10.19527
+ 9.996282
+ 9.734472
+ 9.755906
+ 10.03078
+ 10.19175
+ 10.02878
+ 9.746346
+ 9.710485
+ 9.971399
+ 10.13225
+ 10.03986
+ 9.729824
+ 9.582527
+ 9.900496
+</dep>
+<dep _net3.Vt time>
+ 9.900496
+ 9.691738
+ 9.51644
+ 9.618392
+ 9.903662
+ 9.915166
+ 9.893804
+ 9.853488
+ 9.519202
+ 9.339609
+ 9.527034
+ 9.803995
+ 9.792688
+ 9.787482
+ 9.719529
+ 9.274566
+ 9.483744
+ 9.75023
+ 9.763302
+ 9.860524
+ 9.318868
+ 9.459627
+ 9.803834
+ 9.842158
+ 9.846616
+ 9.463636
+ 9.525494
+ 9.917662
+ 9.98525
+ 9.967172
+ 9.6549
+ 9.629586
+ 9.955189
+ 10.12543
+ 10.05537
+ 9.773965
+ 9.693583
+ 9.936969
+ 10.17562
+ 10.10969
+ 9.826273
+ 9.702035
+ 9.904195
+ 10.16484
+ 10.14172
+ 9.86374
+ 9.691916
+ 9.854722
+ 10.12737
+ 10.14459
+ 9.886673
+ 9.640314
+ 9.788893
+ 10.05045
+ 10.05231
+ 9.900496
+</dep>
+<dep _net4.Vt time>
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+ 10.
+</dep>
+<dep _net5.Vt time>
+ 0.
+ 0.2937385
+ 0.4752865
+ 0.3306874
+-0.09541434
+-0.4470375
+-0.449486
+-0.1008459
+ 0.3264428
+ 0.4988697
+ 0.2816143
+-0.08576235
+-0.4046982
+-0.4944079
+ 0.06988478
+ 0.4888868
+ 0.263629
+-0.3088726
+-0.4745214
+-0.01491755
+ 0.4643389
+ 0.331806
+-0.2378273
+-0.4942105
+-0.09934322
+ 0.4263842
+ 0.3904112
+-0.1599219
+-0.4996172
+-0.1810044
+ 0.3760971
+ 0.4377224
+-0.07734956
+-0.4905535
+-0.2574097
+ 0.3148772
+ 0.4723319
+ 0.007465099
+-0.4672404
+-0.3263444
+ 0.244502
+ 0.4932307
+ 0.09208619
+-0.4303682
+-0.3858188
+ 0.1670362
+ 0.499832
+ 0.1740535
+-0.3810217
+-0.4341074
+ 0.08472621
+ 0.4919332
+ 0.2509713
+-0.3206231
+-0.469779
+ 0.
+</dep>
+<dep _net6.Vt time>
+ 0.
+ 0.2938926
+ 0.4755283
+ 0.3308782
+-0.09550739
+-0.4473034
+-0.4497638
+-0.100967
+ 0.3266832
+ 0.4991999
+ 0.2818507
+-0.08589829
+-0.4050042
+-0.4947614
+ 0.07001571
+ 0.4892495
+ 0.2638871
+-0.309152
+-0.474877
+-0.01494192
+ 0.4646795
+ 0.3320762
+-0.2380442
+-0.4945365
+-0.09946685
+ 0.4266524
+ 0.3906484
+-0.1600428
+-0.4998744
+-0.1811112
+ 0.3762697
+ 0.4379076
+-0.07740665
+-0.4907361
+-0.2575107
+ 0.3149903
+ 0.4724851
+ 0.007471215
+-0.4673862
+-0.3264528
+ 0.2445888
+ 0.4933797
+ 0.09213271
+-0.430501
+-0.3859408
+ 0.1671042
+ 0.499986
+ 0.1741261
+-0.3811486
+-0.4342522
+ 0.08478029
+ 0.492113
+ 0.2510768
+-0.3207582
+-0.4699877
+ 0.
+</dep>
+<dep neg.Vt time>
+ 9.701491
+ 9.386009
+ 9.369775
+ 9.33464
+ 9.983018
+ 10.
+ 10.
+ 9.984677
+ 9.216372
+ 9.198997
+ 9.178262
+ 9.970317
+ 10.
+ 10.
+ 9.176589
+ 9.11916
+ 9.112028
+ 9.999994
+ 10.
+ 9.683055
+ 9.141207
+ 9.156372
+ 9.999915
+ 10.
+ 9.983569
+ 9.259046
+ 9.290493
+ 9.998594
+ 10.
+ 9.999444
+ 9.430236
+ 9.466333
+ 9.976056
+ 10.
+ 9.999979
+ 9.594512
+ 9.621188
+ 9.796614
+ 10.
+ 9.999999
+ 9.691247
+ 9.69857
+ 9.709692
+ 10.
+ 10.
+ 9.684068
+ 9.669146
+ 9.650985
+ 10.
+ 10.
+ 9.589801
+ 9.544339
+ 9.510176
+ 9.999998
+ 10.
+ 9.701491
+</dep>
+<dep pos.Vt time>
+ 9.701491
+ 9.999993
+ 10.
+ 9.999998
+ 9.323129
+ 9.285575
+ 9.261787
+ 9.249864
+ 9.999997
+ 10.
+ 9.999984
+ 9.191134
+ 9.154039
+ 9.144542
+ 9.944184
+ 10.
+ 9.999966
+ 9.112796
+ 9.119554
+ 9.435758
+ 10.
+ 9.999998
+ 9.175875
+ 9.203176
+ 9.24136
+ 10.
+ 10.
+ 9.322912
+ 9.36034
+ 9.393137
+ 10.
+ 10.
+ 9.523575
+ 9.534612
+ 9.565171
+ 9.999998
+ 10.
+ 9.847604
+ 9.663918
+ 9.679609
+ 9.999976
+ 10.
+ 9.991747
+ 9.699896
+ 9.693906
+ 9.999505
+ 10.
+ 9.999583
+ 9.628419
+ 9.603022
+ 9.9845
+ 10.
+ 9.99997
+ 9.475921
+ 9.442061
+ 9.701491
+</dep>
 <dep _net0.Vt time>
  0.7505094
  0.7513089

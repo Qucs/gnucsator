@@ -1,32 +1,31 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 Gnucap   System status
-iterations: op=0, dc=0, tran=84, fourier=0, total=103
-transient timesteps: accepted=16, rejected=3, total=19
+iterations: op=0, dc=0, tran=88, fourier=0, total=214
+transient timesteps: accepted=32, rejected=6, total=38
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=3, subckt=0, model=1, total=4
 dctran density=100.0%, ac density=100.0%
 
 <indep time 16>
  0.
- 15.E-6
- 30.E-6
- 54.5E-6
+ 14.28572E-6
+ 28.57143E-6
+ 46.42857E-6
  100.E-6
- 214.2334E-6
- 289.8668E-6
- 365.5001E-6
- 507.3126E-6
+ 215.4102E-6
+ 291.4757E-6
+ 367.5413E-6
+ 500.656E-6
  900.E-6
  0.001
- 0.00100107
- 0.001001896
- 0.001002435
- 0.001002819
+ 0.001001073
+ 0.001001902
+ 0.001002443
+ 0.001002827
  0.0015
 </indep>
 <dep c.Vt time>
@@ -49,37 +48,91 @@ dctran density=100.0%, ac density=100.0%
 </dep>
 <dep in.Vt time>
  0.
- 0.45
- 0.9
- 1.635
+ 0.4285714
+ 0.8571429
+ 1.392857
  3.
  3.
  3.
  3.
  3.
  3.
- 1.633E-12
--1.626E-12
- 1.624E-12
--1.62E-12
- 1.615E-12
--1.615E-12
+ 1.566E-12
+-1.562E-12
+ 1.56E-12
+-1.556E-12
+ 1.551E-12
+-1.551E-12
 </dep>
 <dep out.Vt time>
  593.323E-12
- 71.35063E-6
- 0.2309984
- 0.924265
+ 40.19304E-6
+ 0.1931338
+ 0.6914641
  2.257419
  2.257418
  2.257419
  2.257418
  2.257419
  2.257418
--11.1312E-6
- 11.11368E-6
--11.08831E-6
- 11.05249E-6
--10.99969E-6
- 11.00083E-6
+-10.43857E-6
+ 10.42227E-6
+-10.39847E-6
+ 10.3651E-6
+-10.31551E-6
+ 10.31666E-6
+</dep>
+<dep c.Vt time>
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+</dep>
+<dep in.Vt time>
+ 0.
+ 0.4285714
+ 0.8571429
+ 1.392857
+ 3.
+ 3.
+ 3.
+ 3.
+ 3.
+ 3.
+ 1.566E-12
+-1.562E-12
+ 1.56E-12
+-1.556E-12
+ 1.551E-12
+-1.551E-12
+</dep>
+<dep out.Vt time>
+ 593.323E-12
+ 40.19304E-6
+ 0.1931338
+ 0.6914641
+ 2.257419
+ 2.257418
+ 2.257419
+ 2.257418
+ 2.257419
+ 2.257418
+-10.43857E-6
+ 10.42227E-6
+-10.39847E-6
+ 10.3651E-6
+-10.31551E-6
+ 10.31666E-6
 </dep>

@@ -185,7 +185,7 @@ void finish_hack(SIM*, OMSTREAM& outFile)
     if(_labels.size() > 1){
       int cc = _counts[0];
       outFile << "<indep " << _labels[0] << " " << cc << ">\n";
-      int i=0;
+      int i = 0;
       for(auto d : CKT_BASE::_sim->_waves[0]){
 	outFile << "  " << d.first << "\n";
 	i+= n/cc;
@@ -228,9 +228,16 @@ void finish_hack(SIM*, OMSTREAM& outFile)
   }else{ untested();
   }
 
-  unsigned i=0;
+  unsigned i = 0;
   for(auto ii : PL){
     std::string itm = ii.label();
+    trace2("xmldump0", i, itm);
+    ++i;
+  }
+  i = 0;
+  for(auto ii : PL){
+    std::string itm = ii.label();
+    trace2("xmldump1", i, itm);
     outFile << "<" << dep << " " << itm.substr(2, itm.length()-3 ) << "." << (char)toupper(itm.at(0))
             << " " << SW << ">\n";
     for(auto d : CKT_BASE::_sim->_waves[i]){
@@ -242,5 +249,6 @@ void finish_hack(SIM*, OMSTREAM& outFile)
 
   assert(i==number_of_probes);
 }
+/*--------------------------------------------------------------------------*/
 /*--------------------------------------------------------------------------*/
 // vim:ts=8:sw=2:noet:

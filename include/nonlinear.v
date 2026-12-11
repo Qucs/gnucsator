@@ -1,4 +1,3 @@
-simulator language=verilog
 // This File is part of gnucap-qucs
 // (C) 2018 Felix Salfelder
 // GPLv3+
@@ -10,14 +9,17 @@ simulator language=verilog
 // AM_Mod:V1 _net1 gnd _net2 U="1 V" f="1 Hz" Phase="0" m="1.0"
 // Phase is broken in qucsator?
 module AM_Mod(\1 , \2 , \3 );
-parameter U=1;
-parameter f=1;
-parameter Phase=0;
-parameter m=1;
-ground gnd;
-Vac #(.U(U) .f(f) .Phase(Phase)) V1(\1 , \2i );
-g_poly_2 #(.c(0.,1.,0.,0.,1.)) mul(\1 , \2j , \1 , \2i , \3 , gnd );
-CCVS h(\2j , \1 , \2 , \1 );
+  electrical  \1 , \2 , \3 , \2i , \2j , gnd;
+  inout  \1 , \2 , \3 ;
+  ground gnd;
+  parameter real U = 1.0;
+  parameter real f = 1.0;
+  parameter real Phase = 0.0;
+  parameter real m = 1.0;
+
+  Vac #(.U(U) .f(f) .Phase(Phase)) V1(\1 , \2i );
+  g_poly_2 #(.c(0.,1.,0.,0.,1.)) mul(\1 , \2j , \1 , \2i , \3 , gnd );
+  CCVS h(\2j , \1 , \2 , \1 );
 endmodule;
 // -------------------------------------------------------------------- //
 // OpAmp:OP1 gnd _net0 _net4 G="1e6" Umax="15 V"
@@ -27,8 +29,6 @@ endmodule;
 // 	vcvs #(.gain(1.)) HH(1, 2, p);
 // endmodule;
 // -------------------------------------------------------------------- //
-simulator lang=spice
-.options noinsensitive
 .subckt spice_diode 1 2
  .parameter area=1
  .parameter N cjo
@@ -40,8 +40,6 @@ simulator lang=spice
  .model mydiode d ( is=Is rs=rs n=N tt=tt cjo=cjo vj=vj m=M )
   D1 1 2 mydiode area=area
 .ends
-
-.verilog
 
 `if 1
 // TODO: this is actually a paramset
@@ -76,11 +74,8 @@ paramset Diode spice_diode
 endparamset
 `endif
 
-simulator lang=spice
-.options noinsensitive
-
-******************************************************************************
-* TODO: verilog
+// ******************************************************************************
+// TODO: verilog
 .subckt Relais(1 2 3 4);
 .parameter Vt=.5
 .parameter Vh=.1
@@ -91,11 +86,11 @@ S1 1 3 2 4 sss
 
 .ends
 
-******************************************************************************
-* .parameter npn=1
-* .parameter pnp=-1
+//*****************************************************************************
+// .parameter npn=1
+// .parameter pnp=-1
 
-* wrap "spice model" into subckt to expose device parameters.
+// wrap "spice model" into subckt to expose device parameters.
 .subckt spice_bjt (c, b, e, s)
  .parameter area=1
  .parameter temp is nf nr ikf ikr vaf var ise ne isc nc bf br rbm irb rc
@@ -134,8 +129,7 @@ S1 1 3 2 4 sss
 *		// .ab=  Ab;
   Q1 (c, b, e, s) mypnp area=area
 .ends
-******************************************************************************
-.verilog
+// ******************************************************************************
 // BJT:BC557B_1 _net4 _net1 _net2 _net1 Type="pnp" Is="3.834e-14" Nf="1.008"
 // Nr="1.005" Ikf="0.08039" Ikr="0.047" Vaf="21.11" Var="32.02"
 // Ise="1.219e-14" Ne="1.528" Isc="2.852e-13" Nc="1.28" Bf="344.4" Br="14.84"
@@ -152,8 +146,9 @@ S1 1 3 2 4 sss
 // Tf="0.0" Xtf="0.0" Vtf="0.0" Itf="0.0" Tr="0.0" Temp="26.85" Kf="0.0"
 // Af="1.0" Ffe="1.0" Kb="0.0" Ab="1.0" Fb="1.0" Ptf="0.0" Xtb="0.0" Xti="3.0"
 // Eg="1.11" Tnom="26.85" Area="1.0"
-//
 module BJT (b, c, e, s);
+  electrical b, c, e, s;
+  inout b, c, e, s;
   parameter Area=1;
   parameter string Type;
   parameter Temp=26.85, Is=3.834e-14, Nf=1.008, Nr=1.005, Ikf=0.08039, Ikr=0.047, Vaf=21.11, Var=32.02;
@@ -179,10 +174,7 @@ module BJT (b, c, e, s);
       .xtb( Xtb) .xti( Xti) .eg(  Eg) .area(Area) .polarity(Type=="npn"?1:-1) .temp(Temp)) npn(c, b, e, s);
 endmodule // BJT
 
-spice
-.options noinsensitive
-
-* todo: paramset for spice models
+// todo: paramset for spice models
 .subckt spice_mos(d, g, s, b);
  .parameter vto=.7, kp=50e-6, gamma=.96, phi=.5763, lambda=0, rd=0, rs=0, rg=0, is=0, n=1., w=3.5u, l=5.5u
  .parameter ld=.5e-6, tox=50e-9, cgdo=0., cgso=0., cgbo=0., cbd=0., cbs=0., pb=.7, mj=.5, fc=.5, cjsw=.05e-9
@@ -209,7 +201,7 @@ spice
   M d g s b mynmos l=l w=w m=1 temp=temp
 .ends
 
-* todo: paramset for spice models
+// todo: paramset for spice models
 .subckt spice_mos(d, g, s, b);
  .parameter vto=.7, kp=50e-6, gamma=.96, phi=.5763, lambda=0, rd=0, rs=0, rg=0, is=0, n=1., w=3.5u, l=5.5u
  .parameter ld=.5e-6, tox=50e-9, cgdo=0., cgso=0., cgbo=0., cbd=0., cbs=0., pb=.7, mj=.5, fc=.5, cjsw=.05e-9
@@ -234,8 +226,6 @@ spice
   M d g s b mypmos l=l w=w m=1 temp=temp
 .ends
 
-.verilog
-
 module MOSFET(g, d, s, b);
   parameter Vt0=.7, Kp=50e-6, Gamma=.96, Phi=.5763, Lambda=0, Rd=0, Rs=0, Rg=0, Is=0, N=1., W=3.5u, L=5.5u;
   parameter Ld=.5e-6, Tox=50e-9, Cgso=0., Cgdo=0., Cgbo=0., Cbd=0., Cbs=0., Pb=.7, Mj=.5, Fc=.5, Cjsw=.05e-9;
@@ -252,13 +242,10 @@ module MOSFET(g, d, s, b);
    ) n(d, g, s, b);
 endmodule // MOSFET
 
-* BUG
+// BUG qucs "constants". should be string or integer.
 parameter on=1
 parameter off=0
-spice
-.options noinsensitive
-* Switch:S1 _net0 _net1 init="off" time="[1 ms]" Ron="0" Roff="1e12" Temp="26.85" MaxDuration="1e-6" Transition="spline"
-*
+// Switch:S1 _net0 _net1 init="off" time="[1 ms]" Ron="0" Roff="1e12" Temp="26.85" MaxDuration="1e-6" Transition="spline"
 .subckt Switch(1 2);
 .parameter init=1
 * .parameter real init_={(init=="on")?1.:0.}
@@ -271,13 +258,11 @@ V1 c 0 pulse rise={2*time} pv={2-6*init} iv={2*init}
 S1 1 2 c 0 sss
 
 .ends
-******************************************************************************
-* OpAmp:OP1 gnd _net0 _net4 G="1e6" Umax="15 V"
+//*****************************************************************************
+// OpAmp:OP1 gnd _net0 _net4 G="1e6" Umax="15 V"
 .subckt OpAmp 1 2 3
 	.parameter G=1
 	.parameter Umax=15
 	E1 3 0 1 2 tanh gain=G limit=Umax
 .ends
-******************************************************************************
-
-.simulator lang=acs
+//*****************************************************************************

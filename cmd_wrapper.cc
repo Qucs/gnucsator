@@ -21,14 +21,15 @@
  * this is essentially the gnucap driver.
  * remember: qucs simulator drivers under construction. see qucs/
  */
-#include "globals.h"
 #include "u_lang.h"
-#include "c_comand.h"
-#include "l_qucs.h"
 #include "u_prblst.h"
 #include "u_sim_data.h"
-#include "e_cardlist.h"
 #include "u_parameter.h"
+#include "c_comand.h"
+#include "l_qucs.h"
+#include "e_cardlist.h"
+#include "s__.h"
+#include "globals.h"
 
 using std::string;
 using std::stringstream;
@@ -43,6 +44,9 @@ enum typeT{
 class AC_WRAP : public CMD {
 public:
 	AC_WRAP(): CMD() {}
+	AC_WRAP(AC_WRAP const& p): CMD(p) {}
+	~AC_WRAP() {}
+	CMD* clone()const override {return new AC_WRAP(*this);}
 public:
 	typedef struct{
 		double _start;
@@ -123,12 +127,13 @@ void AC_WRAP::options(CS& cmd)
 }
 /*--------------------------------------------------------------------------*/
 /*--------------------------------------------------------------------------*/
-class DC_WRAP : public CMD {
+class DC_WRAP : public SIM_DATA {
 public:
-	DC_WRAP(): CMD() {}
+	DC_WRAP(): SIM_DATA() {}
+	DC_WRAP(DC_WRAP const& p): SIM_DATA(p) {}
+	~DC_WRAP() {}
+	DC_WRAP* clone()const override {return new DC_WRAP(*this);}
 private:
-	DC_WRAP(DC_WRAP const& x): CMD() {untested();}
-	DC_WRAP* clone()const override{untested(); return new DC_WRAP(*this);}
 	std::string value_name()const override{ untested();unreachable(); return "";}
 public:
 	typedef struct{
@@ -190,6 +195,8 @@ DISPATCHER<CMD>::INSTALL dac(&command_dispatcher, "DC", (CMD*)&pdc);
 class SP_WRAP : public CMD {
 public:
 	SP_WRAP(): CMD() {}
+	SP_WRAP(SP_WRAP const& p): CMD(p) {}
+	CMD* clone()const override {return new SP_WRAP(*this);}
 public:
 	typedef struct{
 		double _start;
@@ -276,6 +283,9 @@ void SP_WRAP::options(CS& cmd)
 class TRAN_WRAP : public CMD {
 public:
 	TRAN_WRAP(): CMD() {}
+	TRAN_WRAP(TRAN_WRAP const& p): CMD(p) {}
+	~TRAN_WRAP() {}
+	CMD* clone()const override {return new TRAN_WRAP(*this);}
 public:
 	typedef struct{
 		double _start;
@@ -360,16 +370,23 @@ DISPATCHER<CMD>::INSTALL d8(&command_dispatcher, "TR", &p8);
 /*--------------------------------------------------------------------------*/
 // go. run commands that are scattered
 // BUG // that's what 'end' is supposed to do.
-	class GO : public CMD {
+	class GO : public SIM_DATA {
+	public:
+		GO(): SIM_DATA() {}
+		GO(GO const& p): SIM_DATA(p) {}
+		CMD* clone()const override {return new GO(*this);}
+		~GO() {}
 		void do_it(CS&cmd, CARD_LIST*cl)override {
-			trace2("GO", _sim->is_first_expand(), _sim);
+			trace3("GO", _sim->is_first_expand(), _sim, cmd.tail());
 			assert(cl);
+			if(cmd >> "go"){
+			}else{
+			}
 			cmd >> _outfile;
-			// std::string tail=cmd.tail();
 			CMD::command("print tran +v(nodes)", cl);
-			CMD::command("print op v(nodes)", cl);
-			CMD::command("print dc v(nodes)", cl);
-			CMD::command("print ac vr(nodes) vi(nodes)", cl);
+			CMD::command("print op +v(nodes)", cl);
+			CMD::command("print dc +v(nodes)", cl);
+			CMD::command("print ac +vr(nodes) vi(nodes)", cl);
 			CMD::command("print tran -v(gnd)", cl);
 			CMD::command("print op -v(gnd)", cl);
 			CMD::command("print dc -v(gnd)", cl);
@@ -379,10 +396,12 @@ DISPATCHER<CMD>::INSTALL d8(&command_dispatcher, "TR", &p8);
 			CMD* o = NULL;
 			CMD* a = NULL;
 
-			c = command_dispatcher["transient"];
-			s = command_dispatcher["sp"];
-			o = command_dispatcher["op"];
-			a = command_dispatcher["ac"];
+			{
+				c = command_dispatcher["transient"];
+				s = command_dispatcher["sp"];
+				o = command_dispatcher["op"];
+				a = command_dispatcher["ac"];
+			}
 
 			if(!c){ untested();
 				error(bDANGER, "transient command missing, load plugin?\n");
@@ -422,14 +441,19 @@ DISPATCHER<CMD>::INSTALL d8(&command_dispatcher, "TR", &p8);
 			PARAM_LIST* pl = cl->params();
 			assert(pl);
 			for(auto c1 : *cl){
-				if(auto c1cmd=dynamic_cast<CMD*>(c1)){
+				if(c1 == this){ untested();
+				}else if(dynamic_cast<GO*>(c1)){ untested();
+					// nothing.
+				}else if(auto c1cmd=dynamic_cast<SIM_DATA*>(c1)){
+					trace1("GO exec", c1->long_label());
 					auto l = c1cmd->short_label();
 					auto omit = pl->deep_lookup("__omit_"+l);
 					if(omit.has_hard_value()){
 					}else{
 						CS go(CS::_STRING, "go outfile="+_outfile);
-						c1cmd->do_it(go, cl);
+						((CMD*)c1cmd)->do_it(go, cl);
 					}
+				}else if(dynamic_cast<CMD*>(c1)){
 				}else{
 				}
 			}

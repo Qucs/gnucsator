@@ -1,6 +1,6 @@
 
 load ../v_module.so
-load ../lang_verilog.so
+load ../mgsim
 verilog
 
 module a (\1 , \2 );

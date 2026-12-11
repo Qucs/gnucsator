@@ -1,10 +1,16 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
+tran    v(_net0) v(_net1) v(gnd) v(V1.dev) r(R1)
+ac     
+dc     
+op     
+fourier
 open circuit: internal node 2
+go outfile=lang_qucs.1.net.tmp
+^ ? what's this?
 Gnucap   System status
 iterations: op=0, dc=0, tran=11, fourier=0, total=15
 transient timesteps: accepted=4, rejected=0, total=4

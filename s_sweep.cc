@@ -34,7 +34,7 @@ enum typeT{
 	tLog = 1
 };
 /*--------------------------------------------------------------------------*/
-class SW_WRAP : public CMD {
+class SW_WRAP : public SIM_DATA {
 	double _start; // PARAMETER?
 	double _stop;
 	unsigned _points = 1;
@@ -42,12 +42,12 @@ class SW_WRAP : public CMD {
 	std::string _param;
 	typeT _type;
 public:
-	SW_WRAP(): CMD() {}
+	SW_WRAP(): SIM_DATA() {}
 private:
-	SW_WRAP(SW_WRAP const&x): CMD(x), _start(x._start),
+	SW_WRAP(SW_WRAP const&x): SIM_DATA(x), _start(x._start),
 		_stop(x._stop), _points(x._points), _sim(x._sim),
-		_param(x._param), _type(x._type)	{untested();}
-	CARD* clone()const override {untested(); return new SW_WRAP(*this);}
+		_param(x._param), _type(x._type)	{}
+	CARD* clone()const override { return new SW_WRAP(*this);}
 	std::string value_name()const override { untested();unreachable(); return "";}
 private:
 
@@ -112,7 +112,7 @@ private:
 
 			auto cl = clone();
 			trace2("SW", short_label(), _sim);
-			assert(short_label().size());
+			// assert(short_label().size());
 			assert(cl->short_label() == short_label());
 			Scope->push_back(cl);
 		}

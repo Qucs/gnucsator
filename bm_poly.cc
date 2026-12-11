@@ -51,8 +51,9 @@ private:
 public:
   explicit      EVAL_BM_POLY(int c=0);
 		~EVAL_BM_POLY()		{ untested();}
-private: // override vitrual
-  bool		operator==(const COMMON_COMPONENT&)const override;
+private: // override virtual
+  int		compare(COMMON const&)const override;
+  bool          has_less()const override {return false;}
   COMMON_COMPONENT* clone()const override { untested();return new EVAL_BM_POLY(*this);}
   void		print_common_obsolete_callback(OMSTREAM&, LANGUAGE*)const override;
 // not yet  bool use_obsolete_callback_print()const { untested();return false;}
@@ -87,7 +88,7 @@ EVAL_BM_POLY::EVAL_BM_POLY(const EVAL_BM_POLY& p)
 { untested();
 }
 /*--------------------------------------------------------------------------*/
-bool EVAL_BM_POLY::operator==(const COMMON_COMPONENT& x)const
+int EVAL_BM_POLY::compare(COMMON const& x)const
 { untested();
   const EVAL_BM_POLY* p = dynamic_cast<const EVAL_BM_POLY*>(&x);
   bool rv = p
@@ -96,8 +97,8 @@ bool EVAL_BM_POLY::operator==(const COMMON_COMPONENT& x)const
     && _abs == p->_abs
     && _c == p->_c
     && _degree == p->_degree
-    && EVAL_BM_ACTION_BASE::operator==(x);
-  return rv;
+    && !EVAL_BM_ACTION_BASE::compare(x);
+  return !rv;
 }
 /*--------------------------------------------------------------------------*/
 void EVAL_BM_POLY::print_common_obsolete_callback(OMSTREAM& o, LANGUAGE* lang)const

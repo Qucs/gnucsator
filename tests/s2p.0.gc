@@ -1,6 +1,6 @@
 load v_module.so
 load v_instance.so
-load lang_verilog.so
+load mgsim
 load d_spembed.so
 load s_sparam.so
 load c_include.so

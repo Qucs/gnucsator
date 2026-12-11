@@ -1,21 +1,20 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 Gnucap   System status
-iterations: op=0, dc=0, tran=120, fourier=0, total=131
-transient timesteps: accepted=11, rejected=1, total=12
+iterations: op=0, dc=0, tran=120, fourier=0, total=262
+transient timesteps: accepted=22, rejected=2, total=24
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=5, subckt=0, model=0, total=5
 dctran density=68.0%, ac density=68.0%
 
 <indep time 11>
  0.
- 2.1E-6
- 4.2E-6
- 14.49E-6
+ 2.083334E-6
+ 4.166668E-6
+ 14.81482E-6
  100.E-6
  110.E-6
  135.E-6
@@ -26,9 +25,9 @@ dctran density=68.0%, ac density=68.0%
 </indep>
 <dep Input.Vt time>
 -5.
--4.79
--4.58
--3.551
+-4.791667
+-4.583333
+-3.518518
  5.
  5.
  2.5
@@ -39,27 +38,27 @@ dctran density=68.0%, ac density=68.0%
 </dep>
 <dep Output.Vt time>
  0.03693491
- 0.03695093
- 0.03696727
- 0.03704723
- 4.616418
- 4.617223
- 4.616164
- 4.616519
- 4.615587
- 0.03706004
- 0.03691997
+ 0.0369508
+ 0.03696701
+ 0.03704975
+ 4.616416
+ 4.617225
+ 4.616163
+ 4.616521
+ 4.615585
+ 0.03706005
+ 0.03691996
 </dep>
 <dep _net0.Vt time>
  0.8071334
- 0.8071495
- 0.8071651
- 0.8072414
- 0.05887702
- 0.05886134
- 0.0664411
- 0.09614632
- 0.1263787
+ 0.8071494
+ 0.8071649
+ 0.8072438
+ 0.05887703
+ 0.05886133
+ 0.06644111
+ 0.09614629
+ 0.1263788
  0.8072201
  0.80715
 </dep>
@@ -78,14 +77,79 @@ dctran density=68.0%, ac density=68.0%
 </dep>
 <dep _net2.Vt time>
 -2.481532
--2.377199
--2.272207
--1.75769
- 0.7850267
+-2.378033
+-2.273874
+-1.741449
+ 0.7850268
  0.785027
  0.7822218
- 0.7772607
+ 0.7772606
  0.7757423
--1.768218
+-1.768219
+-2.490239
+</dep>
+<dep Input.Vt time>
+-5.
+-4.791667
+-4.583333
+-3.518518
+ 5.
+ 5.
+ 2.5
+-1.25
+-2.1875
+-3.59375
+-5.
+</dep>
+<dep Output.Vt time>
+ 0.03693491
+ 0.0369508
+ 0.03696701
+ 0.03704975
+ 4.616416
+ 4.617225
+ 4.616163
+ 4.616521
+ 4.615585
+ 0.03706005
+ 0.03691996
+</dep>
+<dep _net0.Vt time>
+ 0.8071334
+ 0.8071494
+ 0.8071649
+ 0.8072438
+ 0.05887703
+ 0.05886133
+ 0.06644111
+ 0.09614629
+ 0.1263788
+ 0.8072201
+ 0.80715
+</dep>
+<dep _net1.Vt time>
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+</dep>
+<dep _net2.Vt time>
+-2.481532
+-2.378033
+-2.273874
+-1.741449
+ 0.7850268
+ 0.785027
+ 0.7822218
+ 0.7772606
+ 0.7757423
+-1.768219
 -2.490239
 </dep>

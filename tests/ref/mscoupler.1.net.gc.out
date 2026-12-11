@@ -1,19 +1,46 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 # .SP:SPTC1 Type="lin" Start="0.2 GHz" Stop="4.2 GHz" Points="101" Noi
-^ ? # .SP: no match
+^ ? # .SP: no match in qucs language
 .SP:SPTC1 Type= ... p="4e9" Points="10" Noise="no" NoiseIP="1" NoiseOP="2" s
                                         ^ ? what's this (incomplete)?
 # Eqn:Eqn1 reflect="dB(S[1,1])" isolated="dB(S[3,1])" through="dB(S[2,
-^ ? # Eqn: no match
+^ ? # Eqn: no match in qucs language
 # R:R1 _net0 gnd R=100 
-^ ? # R: no match
+^ ? # R: no match in qucs language
 # .AC:SPTC1 Type="lin" Start="1e10" Stop="1e12" Points="10" 
-^ ? # .AC: no match
+^ ? # .AC: no match in qucs language
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
+parameter SubstTC1 not specified, using default
+parameter SubstTC1 value is "NOT_INPUT"
 parameter SubstTC1 not specified, using default
 parameter SubstTC1 value is "NOT_INPUT"
 parameter SubstTC1 not specified, using default
@@ -43,7 +70,7 @@ parameter SubstTC1 value is "NOT_INPUT"
 parameter SubstTC1 not specified, using default
 parameter SubstTC1 value is "NOT_INPUT"
 Gnucap   System status
-iterations: op=3, dc=0, tran=0, fourier=0, total=13
+iterations: op=3, dc=0, tran=0, fourier=0, total=26
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=4, subckt=4, model=0, total=8

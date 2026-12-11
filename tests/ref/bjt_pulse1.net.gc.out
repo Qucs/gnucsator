@@ -1,12 +1,11 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 Gnucap   System status
-iterations: op=0, dc=0, tran=161, fourier=0, total=196
-transient timesteps: accepted=21, rejected=14, total=35
+iterations: op=0, dc=0, tran=168, fourier=0, total=406
+transient timesteps: accepted=42, rejected=28, total=70
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=3, subckt=0, model=1, total=4
 dctran density=100.0%, ac density=100.0%
@@ -20,10 +19,10 @@ dctran density=100.0%, ac density=100.0%
  98.05288E-6
  98.05288E-6
  100.E-6
- 103.1891E-6
- 108.4402E-6
- 113.6914E-6
- 122.2489E-6
+ 103.1873E-6
+ 108.4294E-6
+ 113.6716E-6
+ 122.2187E-6
  900.E-6
  971.1672E-6
  971.1672E-6
@@ -96,10 +95,79 @@ dctran density=100.0%, ac density=100.0%
  2.257418
  0.2
  0.1999999
--7.906563E-6
- 7.837234E-6
--7.76616E-6
- 7.65514E-6
--7.543372E-6
- 7.54453E-6
+-7.906557E-6
+ 7.837227E-6
+-7.766154E-6
+ 7.655135E-6
+-7.543364E-6
+ 7.544524E-6
+</dep>
+<dep c.Vt time>
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+ 5.
+</dep>
+<dep in.Vt time>
+ 0.
+ 89.99977E-9
+ 2.214672
+ 2.941424
+ 2.941586
+ 2.941586
+ 2.941586
+ 3.
+ 3.
+ 3.
+ 3.
+ 3.
+ 3.
+ 0.8649844
+ 0.8649843
+ 1.268E-12
+-1.261E-12
+ 1.254E-12
+-1.243E-12
+ 1.232E-12
+-1.232E-12
+</dep>
+<dep out.Vt time>
+ 593.323E-12
+ 89.99707E-9
+ 1.487612
+ 2.19984
+ 2.2
+ 2.2
+ 2.2
+ 2.257418
+ 2.257418
+ 2.257418
+ 2.257418
+ 2.257418
+ 2.257418
+ 0.2
+ 0.1999999
+-7.906557E-6
+ 7.837227E-6
+-7.766154E-6
+ 7.655135E-6
+-7.543364E-6
+ 7.544524E-6
 </dep>

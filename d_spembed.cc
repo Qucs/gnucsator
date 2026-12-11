@@ -160,7 +160,8 @@ public:
   explicit COMMON_SPEMBED(const COMMON_SPEMBED& p);
   explicit COMMON_SPEMBED(int c=0);
            ~COMMON_SPEMBED();
-  bool     operator==(const COMMON_COMPONENT&)const override;
+  int      compare(COMMON const&)const override;
+  bool     has_less()const override {return false;}
   COMMON_SPEMBED* clone()const override {return new COMMON_SPEMBED(*this);}
   void     set_param_by_index(int, std::string&, int)override;
   int      set_param_by_name(std::string, std::string)override;
@@ -249,13 +250,13 @@ COMMON_SPEMBED::~COMMON_SPEMBED()
 {
 }
 /*--------------------------------------------------------------------------*/
-bool COMMON_SPEMBED::operator==(const COMMON_COMPONENT& x)const
+int COMMON_SPEMBED::compare(COMMON const& x)const
 {
   const COMMON_SPEMBED* p = dynamic_cast<const COMMON_SPEMBED*>(&x);
-  return (p
+  return !(p
     && _filename == p->_filename
     && _spwave.size() == p->_spwave.size()
-    && COMMON_COMPONENT::operator==(x));
+    && !COMMON_COMPONENT::compare(x));
 }
 /*--------------------------------------------------------------------------*/
 void COMMON_SPEMBED::set_param_by_index(int I, std::string& Value, int Offset)
@@ -525,13 +526,13 @@ CARD* SPEMBED::clone()const
 SPEMBED::SPEMBED(SPEMBED const&p) : COMPONENT(p)
 {
   _node_capacity = net_nodes();
-  if(_node_capacity){ untested();
+  if(_node_capacity){
     _n = new node_t[_node_capacity];
   }else{
     assert(_n == NULL);
   }
   if(p.is_device()){
-    for (int ii = 0;  ii < net_nodes();  ++ii) { untested();
+    for (int ii = 0;  ii < net_nodes();  ++ii) {
       _n[ii] = p._n[ii];
     }
   }else{ untested();

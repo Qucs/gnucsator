@@ -1,4 +1,6 @@
+load ../mgsim 
+     ^ ? plugin not found in .
 module a (.\1 (\1 ),.\2 (\2 ));
-parameter p1=1; 
+  parameter p1=1;
 endmodule // a
 

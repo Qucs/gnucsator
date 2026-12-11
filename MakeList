@@ -28,7 +28,6 @@ PLUGIN_CC = \
 	c_list.cc \
 	c_param.cc \
 	c_uninst.cc \
-	c_vpp.cc \
 	cmd_wrapper.cc \
 	d_eqn.cc \
 	d_gpolyk_wrap.cc \
@@ -40,7 +39,6 @@ PLUGIN_CC = \
 	functions.cc \
 	lang_qucs.cc \
 	lang_spice.cc \
-	lang_verilog.cc \
 	microstrip_wrap.cc \
 	s_dc.cc \
 	s_sparam.cc \

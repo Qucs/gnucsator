@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -7,7 +6,10 @@ M d g s b mypmos l=l w=w m=1 temp=temp
 >>>>>Eqn:Eqn1 I1="1" Export="yes" 
 >>>>>Eqn:Eqn2 R1="1" Export="yes" 
 >>>>>.SW:SW1 Sim="DC1" Type="lin" Param="I1" Start="10m" Stop="20m" Points="2" 
+>>>>>.SW:SW1 Sim="DC1" Type="lin" Param="I1" Start="10m" Stop="20m" Points="2" 
 >>>>>.SW:SW2 Sim="SW1" Type="lin" Param="R1" Start="10" Stop="30" Points="3" 
+>>>>>.SW:SW2 Sim="SW1" Type="lin" Param="R1" Start="10" Stop="30" Points="3" 
+>>>>>.DC:DC1 Temp="26.85" reltol="0.001" abstol="1 pA" vntol="1 uV" saveOPs="no" MaxIter="150" saveAll="no" convHelper="none" Solver="CroutLU" 
 >>>>>.DC:DC1 Temp="26.85" reltol="0.001" abstol="1 pA" vntol="1 uV" saveOPs="no" MaxIter="150" saveAll="no" convHelper="none" Solver="CroutLU" 
 >>>>>go dc_sweep.1.net.tmp 
 Idc.dev: 1 candidate found for isource
@@ -27,9 +29,158 @@ R1 already set. replacing
 R1 already set. replacing
 R1 already set. replacing
 I1 already set. replacing
+>>>>>go dc_sweep.1.net.tmp 
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter NA not specified, using default
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter R * (1. + dT*(Tc1 + dT*Tc2)) not specified, using default
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter NA not specified, using default
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter R * (1. + dT*(Tc1 + dT*Tc2)) not specified, using default
+R1.dev: short circuit
+sweep go outfile=dc_sweep.1.net.tmp
+sweep go outfile=dc_sweep.1.net.tmp R1 10 30 10
+calling op: R1 10 30 10 I1 0.01 0.02 0.01 trace=n basic > dc_sweep.1.net.tmp.dc
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter NA not specified, using default
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter R1 not specified, using default
+parameter R1 value is "NOT_INPUT"
+parameter R * (1. + dT*(Tc1 + dT*Tc2)) not specified, using default
+I1 already set. replacing
+R1 already set. replacing
+R1 already set. replacing
+R1 already set. replacing
+I1 already set. replacing
+R1 already set. replacing
+R1 already set. replacing
+R1 already set. replacing
+R1 already set. replacing
+I1 already set. replacing
 >>>>>status notime 
 Gnucap   System status
-iterations: op=2, dc=12, tran=0, fourier=0, total=14
+iterations: op=2, dc=12, tran=0, fourier=0, total=28
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=1, subckt=0, model=0, total=1
@@ -44,6 +195,14 @@ dctran density=100.0%, ac density=100.0%
    0.01
    0.02
 </indep>
+<dep _net0.V R1 I1>
+ 0.1
+ 0.2
+ 0.3
+ 0.2
+ 0.4
+ 0.6
+</dep>
 <dep _net0.V R1 I1>
  0.1
  0.2

@@ -73,17 +73,15 @@ public:
   }
 
   COMMON_COMPONENT* clone()const override{return new COMMON_G_POLY_K(*this);}
-  bool operator==(const COMMON_COMPONENT&x)const override{
+  int compare(COMMON const&x)const override{
     const COMMON_G_POLY_K* p = dynamic_cast<const COMMON_G_POLY_K*>(&x);
-    if(p){
-      trace3("==", _n_ports, p->_n_ports, EVAL_BM_ACTION_BASE::operator==(x));
-    }
     bool rv = p
       && _n_ports == p->_n_ports
       && _coeffs == p->_coeffs
-      && EVAL_BM_ACTION_BASE::operator==(x);
-    return rv;
+      && !EVAL_BM_ACTION_BASE::compare(x);
+    return !rv;
   }
+  bool has_less()const override {return false;}
 
   int param_count()const override {return 1 + EVAL_BM_ACTION_BASE::param_count(); }
   void parse_type_tail(CS&);

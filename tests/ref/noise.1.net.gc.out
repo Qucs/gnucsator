@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -7,13 +6,13 @@ M d g s b mypmos l=l w=w m=1 temp=temp
 .AC:AC1 Type="l ... ="2 MHz" Points="3" Noise="yes" 
                                         ^ ? what's this (incomplete)?
 Gnucap   System status
-iterations: op=3, dc=0, tran=0, fourier=0, total=6
+iterations: op=2, dc=0, tran=0, fourier=0, total=11
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=4, subckt=0, model=4, total=8
 dctran density=40.6%, ac density=40.6%
 
-#Freq                      vr(_net0)                 vr(_net1)                 vr(_net2)                 vr(_net3)                 vi(_net0)                 vi(_net1)                 vi(_net2)                 vi(_net3)                
- 1.E+6                     0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                       
- 1.5E+6                    0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                       
- 2.E+6                     0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                       
+#Freq                      vr(_net0)                 vr(_net1)                 vr(_net2)                 vr(_net3)                 vi(_net0)                 vi(_net1)                 vi(_net2)                 vi(_net3)                 vr(_net0)                 vr(_net1)                 vr(_net2)                 vr(_net3)                 vi(_net0)                 vi(_net1)                 vi(_net2)                 vi(_net3)                
+ 1.E+6                     0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                       
+ 1.5E+6                    0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                       
+ 2.E+6                     0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                        0.                       

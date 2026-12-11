@@ -1,11 +1,12 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 >>>>>Eqn:Eqn1 I1="1" Export="yes" 
 >>>>>.SW:SW1 Sim="DC1" Type="lin" Param="I1" Start="10m" Stop="50m" Points="5" 
+>>>>>.SW:SW1 Sim="DC1" Type="lin" Param="I1" Start="10m" Stop="50m" Points="5" 
+>>>>>.DC:DC1 Temp="26.85" reltol="0.001" abstol="1 pA" vntol="1 uV" saveOPs="no" MaxIter="150" saveAll="no" convHelper="none" Solver="CroutLU" 
 >>>>>.DC:DC1 Temp="26.85" reltol="0.001" abstol="1 pA" vntol="1 uV" saveOPs="no" MaxIter="150" saveAll="no" convHelper="none" Solver="CroutLU" 
 >>>>>go dc_sweep.2.net.tmp 
 Idc.dev: 1 candidate found for isource
@@ -20,9 +21,85 @@ I1 already set. replacing
 I1 already set. replacing
 I1 already set. replacing
 I1 already set. replacing
+>>>>>go dc_sweep.2.net.tmp 
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter NA not specified, using default
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter NA not specified, using default
+sweep go outfile=dc_sweep.2.net.tmp
+calling op: I1 0.01 0.05 0.01 trace=n basic > dc_sweep.2.net.tmp.dc
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter  NA not specified, using default
+parameter  NA value is "NOT_INPUT"
+parameter I1 not specified, using default
+parameter I1 value is "NOT_INPUT"
+parameter NA not specified, using default
+I1 already set. replacing
+I1 already set. replacing
+I1 already set. replacing
+I1 already set. replacing
+I1 already set. replacing
+I1 already set. replacing
 >>>>>status notime 
 Gnucap   System status
-iterations: op=2, dc=10, tran=0, fourier=0, total=12
+iterations: op=2, dc=10, tran=0, fourier=0, total=24
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=1, subckt=0, model=0, total=1
@@ -35,6 +112,13 @@ dctran density=100.0%, ac density=100.0%
  0.04
  0.05
 </indep>
+<dep _net0.V I1>
+ 0.01
+ 0.02
+ 0.03
+ 0.04
+ 0.05
+</dep>
 <dep _net0.V I1>
  0.01
  0.02

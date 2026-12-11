@@ -5,8 +5,8 @@ load v_module.so
 load v_instance.so
 load d_probe.so
 load s_sparam.so
-load public lang_verilog.so
-load c_vpp.so
+load mgsim
+load plugins/cmd/c_vpp.so
 load c_hide.so
 load c_include.so
 `include ../include/sources.v

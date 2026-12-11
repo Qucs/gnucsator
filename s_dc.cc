@@ -62,8 +62,9 @@ private:
   }
 
 private: // override virtual
-  bool operator==(const COMMON_COMPONENT& p)const override { untested();
-    return dynamic_cast<SWEEPVAL const*>(&p);
+  int compare(const COMMON& p) const override {
+    assert(!has_less());
+    return !dynamic_cast<SWEEPVAL const*>(&p);
   }
   bool has_tr_eval()const override { untested(); return true;}
   bool has_ac_eval()const override { untested();return true;}
@@ -110,7 +111,8 @@ private:
   void	final()override		{ untested();_scope->dc_final();}
   void	finish()override;
 
-  explicit DCOP(const DCOP&): SIM() { untested();unreachable(); incomplete();}
+protected:
+  explicit DCOP(const DCOP&p): SIM(p) { untested(); }
 protected:
   void set_sweepval(int i, double d){
     ::status.set_up.start();
@@ -124,6 +126,12 @@ protected:
     }else if(_zap[i]){ untested();
       assert(_ctrl[i]);
       _ctrl[i]->set_param_by_name("value", v);
+    }else if(_sweepval[i] == &_genout){
+      static COMMON_COMPONENT* gen = bm_dispatcher["gen"];
+      assert(gen);
+      gen->set_param_by_name("init", "");
+      gen->set_param_by_name("init", to_string(d));
+      gen->precalc_last(nullptr);
     }else{
     }
     *_sweepval[i] = d;
@@ -159,26 +167,29 @@ protected:
   TRACE _trace;			/* enum: show extended diagnostics */
   enum {ONE_PT, LIN_STEP, LIN_PTS, TIMES, OCTAVE, DECADE} _stepmode[DCNEST];
   bool _have_param;             /* sweep a param */
+  double _genout;
 };
 /*--------------------------------------------------------------------------*/
 class DC : public DCOP {
 public:
   explicit DC(): DCOP() {}
+  explicit DC(const DC& x): DCOP(x) {set_label("dc");}
   ~DC() {}
+  CARD* clone()const override {return new DC(*this);}
   void	do_it(CS&, CARD_LIST*)override;
 private:
   void	setup(CS&)override;
-  explicit DC(const DC&): DCOP() { untested();unreachable(); incomplete();}
 };
 /*--------------------------------------------------------------------------*/
 class OP : public DCOP {
 public:
   explicit OP(): DCOP() {}
+  explicit OP(const OP& x): DCOP(x) {set_label("op");}
   ~OP() {}
+  CARD* clone()const override {return new OP(*this);}
   void	do_it(CS&, CARD_LIST*)override;
 private:
   void	setup(CS&)override;
-  explicit OP(const OP&): DCOP() { untested();unreachable(); incomplete();}
 };
 /*--------------------------------------------------------------------------*/
 /*--------------------------------------------------------------------------*/
@@ -239,7 +250,7 @@ DCOP::DCOP()
     _reverse[ii] = false;
     _step[ii]=0.;
     _linswp[ii]=true;
-    _sweepval[ii]=&_sim->_genout;
+    _sweepval[ii]=&_genout;
     _zap[ii] = NULL;
     _ctrl[ii] = NULL;
     _stepmode[ii] = ONE_PT;
@@ -297,7 +308,6 @@ void OP::setup(CS& Cmd)
   }
   
   _step[0] = 0.;
-  _sim->_genout = 0.;
 
   options(Cmd,0);
 
@@ -373,7 +383,6 @@ void DC::setup(CS& Cmd)
 	// leave it as it was .. repeat Cmd with no args
       }
       
-      _sim->_genout = 0.;
       options(Cmd,_n_sweeps);
     }
   }else{ untested();
@@ -398,7 +407,8 @@ void DC::setup(CS& Cmd)
     }else if (_param_name[ii] != "") {
       _sweepval[ii] = &_param[ii];
     }else{ // generator
-      _sweepval[ii] = &_sim->_genout;			// point to value to patch
+	   incomplete();
+      _sweepval[ii] = &_genout;			// point to value to patch
     }
   }
   _sim->_freq = 0;

@@ -159,7 +159,7 @@ public:
       _range = range_expr;
       pl->set(Name, Value.string());
       if(!owner()){
-      }else{ untested();
+      }else{
 	owner()->set_param_by_name(Name, "");
       }
 

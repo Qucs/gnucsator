@@ -1,5 +1,5 @@
 
-* load public ../lang_verilog.so
+* load public ../mgsim
 * load public ../v_instance.so
 load ../v_module.so
 load ../lang_spice.so

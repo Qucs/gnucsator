@@ -1,15 +1,14 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 # Eqn:Eqn2 T="twoport(S,'S','T')" Export="yes" 
-^ ? # Eqn: no match
+^ ? # Eqn: no match in qucs language
 .SP:SP1 Type="l ... p="6e9" Points="11" Noise="no" NoiseIP="1" NoiseOP="2" s
                                         ^ ? what's this (incomplete)?
 Gnucap   System status
-iterations: op=3, dc=0, tran=0, fourier=0, total=14
+iterations: op=3, dc=0, tran=0, fourier=0, total=28
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=2, subckt=2, model=0, total=4

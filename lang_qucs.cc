@@ -421,7 +421,7 @@ void LANG_QUCSATOR::parse_args(CS& cmd, CARD* x)
 							xx->set_param_by_name(Name, value);
 						}
 
-					}catch (Exception_No_Match&) {untested();
+					}catch (Exception_No_Match&) {
 						cmd.warn(bDANGER, there, x->long_label() + ": bad parameter " + Name + " ignored");
 					}
 				}
@@ -539,7 +539,13 @@ DEV_DOT* LANG_QUCSATOR::parse_command(CS& cmd, DEV_DOT* x)
 	trace2("LANG_QUCSATOR::parse_command cmdproc", cmd.fullstring(), scope);
 	cmdproc(cmd, scope);
 
-	if(dynamic_cast<CMD const*>(x)){
+	if(auto cc = dynamic_cast<SIM_DATA*>(x)){
+		//std::string s;
+		//cmd >> s;
+		assert(scope == x->scope());
+		cc->cmdproc(cmd);
+		return x;
+	}else if(dynamic_cast<CMD const*>(x)){
 		// return x; not yet
 		x->purge();
 		delete x;
@@ -594,7 +600,7 @@ BASE_SUBCKT* LANG_QUCSATOR::parse_module(CS& cmd, BASE_SUBCKT* x)
 	for( auto i = cpar.begin(); i != cpar.end(); ++i) {
 		if(i.name()!="Type") {
 			x->set_param_by_name(i.name(), "");
-		}else{
+		}else{ untested();
 		}
 	}
 
@@ -855,7 +861,7 @@ void LANG_QUCSATOR::print_paramset(OMSTREAM& o, const MODEL_CARD* x)
 }
 /*--------------------------------------------------------------------------*/
 void LANG_QUCSATOR::print_module(OMSTREAM& o, const BASE_SUBCKT* x)
-{
+{ untested();
 	assert(x);
 	assert(x->subckt());
 
@@ -864,7 +870,7 @@ void LANG_QUCSATOR::print_module(OMSTREAM& o, const BASE_SUBCKT* x)
 	o << '\n';
 
 	for (CARD_LIST::const_iterator 
-			ci = x->subckt()->begin(); ci != x->subckt()->end(); ++ci) {
+			ci = x->subckt()->begin(); ci != x->subckt()->end(); ++ci) { untested();
 		print_item(o, *ci);
 	}
 
@@ -882,9 +888,9 @@ void LANG_QUCSATOR::print_instance(OMSTREAM& o, const COMPONENT* x)
 }
 /*--------------------------------------------------------------------------*/
 void LANG_QUCSATOR::print_comment(OMSTREAM& o, const DEV_COMMENT* x)
-{
+{ untested();
 	assert(x);
-	if (x->comment()[1] != '+') {
+	if (x->comment()[1] != '+') { untested();
 		o << x->comment() << '\n';
 	}else{ untested();
 	}
@@ -929,7 +935,7 @@ void LANG_QUCSATOR::print_args(OMSTREAM& o, const COMPONENT* x)
 				}else{ untested();
 				}
 				o << x->param_value(ii);
-			}else{
+			}else{ untested();
 			}
 		}
 }

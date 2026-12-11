@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -9,11 +8,11 @@ C:C1 gnd _net0 C="30 pF" V=""
 .SP:SP1 Type="l ... ="5 GHz" Points="3" Noise="no" NoiseIP="1" NoiseOP="2" s
                                         ^ ? what's this (incomplete)?
 Gnucap   System status
-iterations: op=3, dc=0, tran=0, fourier=0, total=6
+iterations: op=3, dc=0, tran=0, fourier=0, total=12
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
-nodes: user=4, subckt=3, model=0, total=7
-dctran density=63.3%, ac density=63.3%
+nodes: user=3, subckt=3, model=0, total=6
+dctran density=66.7%, ac density=66.7%
 
 <indep frequency 3>
  1.E+9
@@ -21,47 +20,47 @@ dctran density=63.3%, ac density=63.3%
  5.E+9
 </indep>
 <dep S[3,3] frequency>
--0.9523145-j0.2218730955
--0.9967976-j0.07060491768
--0.9983972-j0.04167722282
+-0.9695319-j0.244077678
+-0.9974918-j0.07066548537
+-0.9991336-j0.04124573079
 </dep>
 <dep S[3,2] frequency>
--0.1422434-j0.03844372064
--237.7643E-6+j0.02628384795
- 0.02651672-j0.003272593294
+ 0.+j0.
+ 0.+j0.
+ 0.+j0.
 </dep>
 <dep S[3,1] frequency>
--0.1422434-j0.03844372067
--237.7643E-6+j0.02628384796
- 0.02651672-j0.003272593294
+ 0.+j0.
+ 0.+j0.
+ 0.+j0.
 </dep>
 <dep S[2,3] frequency>
--0.1422434-j0.03844372064
--237.7643E-6+j0.02628384795
- 0.02651672-j0.003272593294
+ 0.+j0.
+ 0.+j0.
+ 0.+j0.
 </dep>
 <dep S[2,2] frequency>
- 0.2104603+j0.5695700855
- 575.1181E-6-j0.01597055734
- 0.1382918-j0.5006507297
+-0.5061647+j0.8585589076
+ 0.9896701-j0.08426099902
+-0.6644953-j0.7353690615
 </dep>
 <dep S[2,1] frequency>
- 0.7166249-j0.288988822
--0.989095+j0.06829044169
- 0.8027871+j0.2347183318
+ 0.+j0.
+ 0.+j0.
+ 0.+j0.
 </dep>
 <dep S[1,3] frequency>
--0.1422434-j0.03844372067
--237.7643E-6+j0.02628384796
- 0.02651672-j0.003272593294
+ 0.+j0.
+ 0.+j0.
+ 0.+j0.
 </dep>
 <dep S[1,2] frequency>
- 0.7166249-j0.288988822
--0.989095+j0.06829044169
- 0.8027871+j0.2347183318
+ 0.+j0.
+ 0.+j0.
+ 0.+j0.
 </dep>
 <dep S[1,1] frequency>
- 0.2104603+j0.5695700858
- 575.1181E-6-j0.01597055733
- 0.1382918-j0.5006507297
+-0.5061647+j0.8585589076
+ 0.9896701-j0.08426099902
+-0.6644953-j0.7353690615
 </dep>

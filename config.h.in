@@ -30,7 +30,7 @@
 /*--------------------------------------------------------------------------*/
 #else
 #if !defined(DEFAULT_PLUGINS)
-  #define DEFAULT_PLUGINS "gnucap-default-plugins.so"
+  #define DEFAULT_PLUGINS "apps analysis bm devices func lang logic mg util"
 #endif
 #if !defined(SYSTEMSTARTFILE)
   #define SYSTEMSTARTFILE systemstartfile(argv[0])

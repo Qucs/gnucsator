@@ -1,12 +1,15 @@
 
 module main ();
-ground gnd;
-//# Qucs 0.0.19  /tmp/neur.sch 
-module TESTSUB (._net0(_net0),._net1(_net1));
-R #(.R(RES)) a (.p(_net0),.n(_net1));
+  ground gnd;
+  //# Qucs 0.0.19  /tmp/neur.sch 
+  module TESTSUB (._net0(_net0),._net1(_net1));
+    R #(.R(RES)) a (.p(_net0),.n(_net1));
   endmodule // TESTSUB
 
-TESTSUB #(.Type(TESTSUB),.RES(2)) T1 (._net0(_net1),._net1(gnd));
-Idc #(.I(5)) V1 (.\1 (_net1),.\2 (gnd));
+  
+  // spice? ".DC:DC1 Temp="26.85" reltol="0.001" abstol="1 pA" vntol="1 uV" saveOPs="no" MaxIter="150" saveAll="no" convHelper="none" Solver="CroutLU" "
+  // spice? ".DC:DC1 Temp="26.85" reltol="0.001" abstol="1 pA" vntol="1 uV" saveOPs="no" MaxIter="150" saveAll="no" convHelper="none" Solver="CroutLU" "
+  TESTSUB #(.Type(TESTSUB),.RES(2)) T1 (._net0(_net1),._net1(gnd));
+  Idc #(.I(5)) V1 (.\1 (_net1),.\2 (gnd));
 endmodule // main
 

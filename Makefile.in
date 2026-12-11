@@ -52,7 +52,7 @@ endif
 # GNUCAP_CXXFLAGS+= -shared
 
 # for now. does it make sense?
-GNUCSATOR_CXXFLAGS = -std=c++11 -fPIC $(GNUCAP_CXXFLAGS) $(CXXFLAGS)
+GNUCSATOR_CXXFLAGS = -I. -std=c++11 -fPIC $(GNUCAP_CXXFLAGS) $(CXXFLAGS)
 
 # TODO: is this platform dependent?
 GSL_LIBS = -lgsl -lblas -lgslcblas

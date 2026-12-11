@@ -496,7 +496,7 @@ DEV_COMMENT* LANG_SPICE_BASE::parse_comment(CS& cmd, DEV_COMMENT* x)
 }
 /*--------------------------------------------------------------------------*/
 DEV_DOT* LANG_SPICE_BASE::parse_command(CS& cmd, DEV_DOT* x)
-{ untested();
+{
   assert(x);
   CARD_LIST* scope = (x->owner()) ? x->owner()->subckt() : &CARD_LIST::card_list;
 
@@ -508,9 +508,9 @@ DEV_DOT* LANG_SPICE_BASE::parse_command(CS& cmd, DEV_DOT* x)
 
   std::string s;
   cmd >> s;
-  if(auto cc = dynamic_cast<CMD*>(x)){untested();
+  if(auto cc = dynamic_cast<CMD*>(x)){
     trace1("set??", s);
-    if(s[0] == '.') { untested();
+    if(s[0] == '.') {
       x->set(s.substr(1) + " " + cmd.tail());
     }else{ untested();
       x->set(s + " " + cmd.tail());
@@ -518,7 +518,7 @@ DEV_DOT* LANG_SPICE_BASE::parse_command(CS& cmd, DEV_DOT* x)
     assert(scope == x->scope());
     cc->cmdproc(cmd);
     return x;
-  }else{ untested();
+  }else{
     x->set(cmd.fullstring());
   }
 
@@ -702,7 +702,7 @@ static char fix_case(char c)
 }
 /*--------------------------------------------------------------------------*/
 void LANG_SPICE_BASE::print_paramset(OMSTREAM& o, const MODEL_CARD* x)
-{ untested();
+{
   assert(x);
   o << ".model " << x->short_label() << ' ' << x->dev_type() << " (";
   print_args(o, x);

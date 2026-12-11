@@ -108,7 +108,6 @@ void TRANSIENT::sweep()
   }
   
   first();
-  _sim->_genout = gen();
   
   if (_sim->uic_now()) {//12
     advance_time();
@@ -146,7 +145,6 @@ void TRANSIENT::sweep()
   while (next()) {//43128
     _sim->_bypass_ok = false;
     _sim->_phase = p_TRAN;
-    _sim->_genout = gen();
     _converged = solve(OPT::TRHIGH,_trace);
 
     _accepted = _converged && review();
@@ -190,7 +188,7 @@ void TRANSIENT::sweep()
   }
 }
 /*--------------------------------------------------------------------------*/
-void TRANSIENT::set_step_cause(STEP_CAUSE C)
+void TRANSIENT::set_step_cause(int C)
 {//44477
   switch (C) {
   case scITER_A:untested();
@@ -558,7 +556,7 @@ bool TRANSIENT::next()
 }
 /*--------------------------------------------------------------------------*/
 bool TRANSIENT::review()
-{//43418
+{
   ::status.review.start();
   _sim->count_iterations(iTOTAL);
 
@@ -566,33 +564,38 @@ bool TRANSIENT::review()
 
 #if 0
   // not ready for this yet.
-  _time_by_ambiguous_event = TIME_t(time_by._event).to_double();
-  _time_by_error_estimate  = TIME_t(time_by._error_estimate).to_double();
+  _time_by_ambiguous_event = TIME_t(time_by.event()).to_double();
+  _time_by_error_estimate  = TIME_t(time_by.error_estimate()).to_double();
 #else
   double mintime    = _time1       + 2*_sim->_dtmin;
   double rejecttime = _sim->_time0 - 2*_sim->_dtmin;
   double creeptime  = _sim->_time0 + 2*_sim->_dtmin;
 
-  if (time_by._event < mintime) {//99
+  if (time_by.event() < mintime) {//104
     _time_by_ambiguous_event = mintime;
-  }else{//43319
-    _time_by_ambiguous_event = time_by._event;
+  }else{//63291
+    _time_by_ambiguous_event = time_by.event();
   }
-  if (up_order(rejecttime, _time_by_ambiguous_event, creeptime)) {//234
+  if (up_order(rejecttime, _time_by_ambiguous_event, creeptime)) {//245
     _time_by_ambiguous_event = creeptime;
-  }else{//43184
+  }else{//63150
   }
 
+  if (time_by.is_ok()) {
+    _time_by_error_estimate = _sim->_time0 + time_by.dt_estimate();
+  }else{
+    _time_by_error_estimate = _time1 + time_by.dt_estimate();
+    // assert(_time_by_error_estimate < _sim->_time0);
+  }
   rejecttime = _sim->_time0 - 1.1*_sim->_dtmin;
   creeptime  = _sim->_time0 + 1.1*_sim->_dtmin;
-  if (time_by._error_estimate < mintime) {//24
+  if (_time_by_error_estimate < mintime) {//26
     _time_by_error_estimate = mintime;
-  }else{//43394
-    _time_by_error_estimate = time_by._error_estimate;
+  }else{//63369
   }
-  if (up_order(rejecttime, _time_by_error_estimate, creeptime)) {//25
+  if (up_order(rejecttime, _time_by_error_estimate, creeptime)) {//29
     _time_by_error_estimate = creeptime;
-  }else{//43393
+  }else{//63366
   }
 #endif
   trace4("review", _time1, _sim->_time0, _time_by_ambiguous_event, _time_by_error_estimate);

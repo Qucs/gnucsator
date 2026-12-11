@@ -1,11 +1,10 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 Gnucap   System status
-iterations: op=14, dc=14, tran=0, fourier=0, total=28
+iterations: op=14, dc=14, tran=0, fourier=0, total=112
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=2, subckt=0, model=0, total=2
@@ -19,4 +18,10 @@ dctran density=100.0%, ac density=100.0%
 </indep>
 <indep Pr1.V 1>
 -0.7146539
+</indep>
+<indep _net0.V 1>
+-0.7146539
+</indep>
+<indep _net1.V 1>
+-1.429308
 </indep>

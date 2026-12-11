@@ -44,7 +44,8 @@ public:
   }
 		~EVAL_BM_VALUE()	{ trace0("~EVAL_BM_VALUE");}
 private: // override virtual
-  bool		operator==(const COMMON_COMPONENT&)const override;
+  int		compare(COMMON const&)const override;
+  bool          has_less()const override {return false;}
   COMMON_COMPONENT* clone()const override { untested(); return new EVAL_BM_VALUE(*this);}
   void		print_common_obsolete_callback(OMSTREAM&, LANGUAGE*)const override;
   bool		is_trivial()const override;
@@ -63,10 +64,10 @@ private: // override virtual
 static EVAL_BM_VALUE p1(CC_STATIC);
 static DISPATCHER<COMMON_COMPONENT>::INSTALL d1(&bm_dispatcher, "qucs_value", &p1);
 /*--------------------------------------------------------------------------*/
-bool EVAL_BM_VALUE::operator==(const COMMON_COMPONENT& x)const
+int EVAL_BM_VALUE::compare(COMMON const& x)const
 { untested();
   const EVAL_BM_VALUE* p = dynamic_cast<const EVAL_BM_VALUE*>(&x);
-  return  p && EVAL_BM_ACTION_BASE::operator==(x);
+  return  !p || EVAL_BM_ACTION_BASE::compare(x);
 }
 /*--------------------------------------------------------------------------*/
 void EVAL_BM_VALUE::print_common_obsolete_callback(OMSTREAM& o, LANGUAGE*)const

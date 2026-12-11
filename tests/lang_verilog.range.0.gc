@@ -1,5 +1,5 @@
 
-load public ../lang_verilog.so
+load public ../mgsim
 load ../c_param.so
 load ../v_module.so
 load ../v_instance.so

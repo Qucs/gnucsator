@@ -80,7 +80,7 @@ void SIM::outdata(double x, int outflags)
  */
 void SIM::head(double, double, const std::string&)
 {
-  if (_sim->_waves) { untested();
+  if (_sim->_waves) {
     delete [] _sim->_waves;
   }else{
   }

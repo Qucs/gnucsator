@@ -1,13 +1,13 @@
 
 module main ();
-ground gnd;
-//# Qucs 0.0.19  /home/felix/extern/gnucap-qucs/examples/switch.sch 
-Switch #(.init(on),.time(.2ms),.Roff(1e12),.Ron(0)) S4 (.\1 (_net0),.\2 (_net1));
-Vdc #(.U(3.7)) V1 (.p(_net2),.n(gnd));
-R #(.R(12k),.Temp(26.85),.Tnom(26.85),.Tc1(0.0),.Tc2(0.0)) R2 (.p(_net1),.n(_net3));
-VProbe #() Pr1 (.p(_net3),.n(_net4));
-R #(.R(180),.Temp(26.85),.Tnom(26.85),.Tc1(0.0),.Tc2(0.0)) R1 (.p(gnd),.n(_net4));
-R #(.R(12k),.Temp(26.85),.Tnom(26.85),.Tc1(0.0),.Tc2(0.0)) R3 (.p(_net2),.n(_net3));
-Switch #(.init(off),.time(0.1ms),.Roff(1e12),.Ron(0)) S3 (.\1 (gnd),.\2 (_net0));
+  ground gnd;
+  //# Qucs 0.0.19  /home/felix/extern/gnucap-qucs/examples/switch.sch 
+  Switch #(.init(on),.time(.2ms),.Roff(1e12),.Ron(0)) S4 (.\1 (_net0),.\2 (_net1));
+  Vdc #(.U(3.7)) V1 (.p(_net2),.n(gnd));
+  R #(.R(12k),.Temp(26.85),.Tnom(26.85),.Tc1(0.0),.Tc2(0.0)) R2 (.p(_net1),.n(_net3));
+  VProbe #() Pr1 (.p(_net3),.n(_net4));
+  R #(.R(180),.Temp(26.85),.Tnom(26.85),.Tc1(0.0),.Tc2(0.0)) R1 (.p(gnd),.n(_net4));
+  R #(.R(12k),.Temp(26.85),.Tnom(26.85),.Tc1(0.0),.Tc2(0.0)) R3 (.p(_net2),.n(_net3));
+  Switch #(.init(off),.time(0.1ms),.Roff(1e12),.Ron(0)) S3 (.\1 (gnd),.\2 (_net0));
 endmodule // main
 

@@ -13,14 +13,18 @@
 * (default=3, cubic)
 * options trsteporder=1
 
-* todo: split
-load gnucap-default-plugins.so
+load devices
+load util
+load logic
+load mg
+load bm
+load lang
+load analysis
+load func
 
 attach qucs/c_uninst.so
-uninstall lang verilog
-uninstall command verilog
-uninstall command module
-uninstall command macromodule
+*uninstall command module
+*uninstall command macromodule
 uninstall command dc
 uninstall bm sweepval
 uninstall command list
@@ -37,12 +41,12 @@ uninstall comp C
 uninstall comp L
 uninstall comp R
 uninstall comp X
-uninstall comp subckt
+*uninstall comp subckt
 unload qucs/c_uninst.so
 
 * todo: use upstream infrastructure.
-load qucs/d_subckt.so
-load qucs/v_module.so
+*load qucs/d_subckt.so
+*load qucs/v_module.so
 
 options numdgt 40
 load qucs/bm_value.so
@@ -59,8 +63,7 @@ load qucs/Vrect.so
 load qucs/mux4to1.so
 *load d_qucs_opamp.so
 load qucs/lang_qucs.so
-load public qucs/lang_verilog.so
-load qucs/c_vpp.so
+load plugins/cmd/c_vpp.so
 load qucs/functions.so
 load qucs/s_dc.so
 load qucs/s_tr.so
@@ -82,8 +85,9 @@ load mgsim/d_vapot_br.so
 load mgsim/d_va_absdelay.so
 load mgsim/v_instance.so
 load mgsim/v_paramset.so
+load mgsim/lang_verilog.so
 
-acs
+verilog
 
 set_includepath @PKGINCLUDEDIR@
 `include all.v

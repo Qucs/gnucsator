@@ -27,6 +27,7 @@ if [ -n "$2" ]; then
 fi
 
 $GNUCSATOR <<EOF
+options trace
 qucs
 
 \`load_net $1 main

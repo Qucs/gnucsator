@@ -83,7 +83,7 @@ public:
 
 	//    break;
 	  }
-	}else{ untested();
+	}else{
 	  i = findbranch(cmd, ++i); // next match
 	}
       }

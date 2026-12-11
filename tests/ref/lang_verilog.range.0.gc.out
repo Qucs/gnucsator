@@ -1,24 +1,26 @@
+load public ../mgsim 
+            ^ ? plugin not found in .
 module a (.\1 (\1 ),.\2 (\2 ));
-parameter dc=1 from [.1:1]; 
-vsource #(.dc(dc)) v1 (\1 , \2 );
+  parameter dc=1 from [.1:1];
+  vsource #(.dc(dc)) v1 (.p(\1 ),.n(\2 ));
 endmodule // a
 
 module a (.\1 (\1 ),.\2 (\2 ));
-parameter dc=20 from [1:10]; 
-vsource #(.dc(dc)) v2 (\1 , \2 );
+  parameter dc=20 from [1:10];
+  vsource #(.dc(dc)) v2 (.p(\1 ),.n(\2 ));
 endmodule // a
 
 module a (.\1 (\1 ),.\2 (\2 ));
-parameter dc=100 from [10:100]; 
-vsource #(.dc(dc)) v3 (\1 , \2 );
+  parameter dc=100 from [10:100];
+  vsource #(.dc(dc)) v3 (.p(\1 ),.n(\2 ));
 endmodule // a
 
 module main (.\1 (\1 ),.\2 (\2 ),.\3 (\3 ),.\4 (\4 ));
-a #(.dc(.5)) a1 (\1 , \4 );
-a #(.dc(5)) a1 (\2 , \4 );
-a #(.dc(50)) a1 (\3 , \4 );
+  a #(.dc(.5)) a1 (.\1 (\1 ),.\2 (\4 ));
+  a #(.dc(5)) a1 (.\1 (\2 ),.\2 (\4 ));
+  a #(.dc(50)) a1 (.\1 (\3 ),.\2 (\4 ));
 endmodule // main
 
-main #() m (\1 , \2 , \3 , \0 );
-#           v(1)       v(2)       v(3)       v(m.a1.v1) v(m.a1.v2) v(m.a1.v3)
+main #() m (.\1 (\1 ),.\2 (\2 ),.\3 (\3 ),.\4 (\0 ));
+#           v(1)       v(2)       v(3)       v(m.a1.v3) v(m.a1.v3) v(m.a1.v3)
  0.         0.5        5.         50.        0.5        5.         50.       

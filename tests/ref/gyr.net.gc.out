@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -54,8 +53,50 @@ open circuit: internal node 2
 open circuit: internal node 6
 open circuit: internal node 2
 open circuit: internal node 6
+dB(S[1,1])
+      ^ ? missing ]?
+phase(S[1,1])
+         ^ ? missing ]?
+dB(S[1,1])
+      ^ ? missing ]?
+phase(S[1,1])
+         ^ ? missing ]?
+dB(S[1,1])
+      ^ ? missing ]?
+phase(S[1,1])
+         ^ ? missing ]?
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
+open circuit: internal node 2
+open circuit: internal node 6
 Gnucap   System status
-iterations: op=3, dc=0, tran=0, fourier=0, total=18
+iterations: op=3, dc=0, tran=0, fourier=0, total=36
 transient timesteps: accepted=0, rejected=0, total=0
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=8, subckt=1, model=0, total=9

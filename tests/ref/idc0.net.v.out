@@ -1,7 +1,7 @@
 
 module main ();
-ground gnd;
-Idc #(.I(8m)) I1 (.\1 (gnd),.\2 (_net1));
-R #(.R(200)) R5 (.p(gnd),.n(_net1));
+  ground gnd;
+  Idc #(.I(8m)) I1 (.\1 (gnd),.\2 (_net1));
+  R #(.R(200)) R5 (.p(gnd),.n(_net1));
 endmodule // main
 

@@ -23,7 +23,6 @@
  */
 #include <globals.h>
 #include <u_prblst.h>
-#include <u_sim_data.h>
 #include <e_cardlist.h>
 #include <u_lang.h>
 #include <ap.h>
@@ -267,12 +266,10 @@ public:
   ~MAIN() { untested();
     // CARD_LIST::card_list already gone!
     CKT_BASE::_probe_lists = NULL;
-    CKT_BASE::_sim = NULL;
   }
 
   int operator()(int argc, char *const*argv);
 private:
-  SIM_DATA _sim_data;
   PROBE_LISTS _probe_lists;
   INDIRECT<ATTRIB_LIST_p> _attrib_list;
   // CARD* _root;
@@ -310,7 +307,6 @@ int main(int argc, char *const* argv)
 int MAIN::operator()(int argc, char *const* argv)
 {
   prepare_env();
-  CKT_BASE::_sim = &_sim_data;
   CKT_BASE::_probe_lists = &_probe_lists;
   try {
 
@@ -346,7 +342,7 @@ int MAIN::operator()(int argc, char *const* argv)
           }catch (Exception_End_Of_Input& e) {
             error(bDANGER, e.message() + '\n');
             break;
-          }catch (Exception& e) { untested();
+          }catch (Exception& e) {
             error(bDANGER, e.message() + '\n');
           }
         }else{ untested();

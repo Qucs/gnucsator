@@ -58,7 +58,7 @@ DISPATCHER<CMD>::INSTALL d1(&command_dispatcher, "add_includepath", &p1);
 /*--------------------------------------------------------------------------*/
 class CMD_INCLUDE : public CMD {
 public:
-  void do_it(CS& cmd, CARD_LIST* Scope)override { untested();
+  void do_it(CS& cmd, CARD_LIST* Scope)override {
     trace1("CMD_INCLUDE::do_it", Scope);
     if(Scope == &CARD_LIST::card_list){
     }else{ untested();
@@ -78,7 +78,7 @@ public:
 #if 1
       trace2("include", file_name, module_name);
 
-      if(module_name!=""){ untested();
+      if(module_name!=""){
         auto c = device_dispatcher.clone("subckt");
         assert(c);
         c->set_owner(nullptr);
@@ -90,8 +90,7 @@ public:
         env->set_label(module_name);
         Scope->push_back(env);
         Scope = owner->scope();
-        CMD::command("ground gnd;",Scope);
-      }else{ untested();
+      }else{
       }
 #endif
 
@@ -134,6 +133,22 @@ public:
 
       CS file(CS::_INC_FILE, std::string(full_file_name));
       chdir(dir);
+
+      // does not work, because language is Qucs
+      // LANGUAGE->new__instance(ground, owner, Scope);
+      {
+        CARD* c = command_dispatcher["ground"];
+        assert(c);
+        c = c->clone();
+        assert(c);
+        CMD* gg = prechecked_cast<CMD*>(c);
+        gg->set_owner(owner);
+        CS gnd(CS::_STRING, std::string("gnd;"));
+        gg->do_it(gnd, Scope);
+        Scope->push_back(gg);
+        // TODO declare nets as electrical
+      }
+
 
       for (;;) {
         trace2("q CMD_INCLUDE::do_it >", file_name , file.fullstring() );

@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -52,9 +51,53 @@ parameter mysub not specified, using default
 parameter mysub value is "NOT_INPUT"
 parameter mysub not specified, using default
 parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
+parameter mysub not specified, using default
+parameter mysub value is "NOT_INPUT"
 Gnucap   System status
-iterations: op=0, dc=0, tran=35, fourier=0, total=47
-transient timesteps: accepted=12, rejected=0, total=12
+iterations: op=0, dc=0, tran=35, fourier=0, total=94
+transient timesteps: accepted=24, rejected=0, total=24
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=3, subckt=0, model=0, total=3
 dctran density=77.8%, ac density=77.8%
@@ -130,6 +173,48 @@ dctran density=77.8%, ac density=77.8%
  0.
 </dep>
 <dep Pr2.Vt time>
+ 0.
+ 0.06279052
+ 0.1253332
+ 0.2263113
+ 0.7023789
+ 0.9709523
+ 0.8342359
+ 0.1603823
+-0.6167361
+-0.9967584
+-0.7350006
+ 0.
+</dep>
+<dep _net0.Vt time>
+ 0.
+ 0.06279052
+ 0.1253332
+ 0.2263113
+ 0.7023789
+ 0.9709523
+ 0.8342359
+ 0.1603823
+-0.6167361
+-0.9967584
+-0.7350006
+ 0.
+</dep>
+<dep post.Vt time>
+ 0.
+ 0.04186034
+ 0.08355548
+ 0.1508742
+ 0.4682526
+ 0.6473015
+ 0.5561573
+ 0.1069216
+-0.4111574
+-0.6645056
+-0.4900004
+ 0.
+</dep>
+<dep pre.Vt time>
  0.
  0.06279052
  0.1253332

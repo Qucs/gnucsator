@@ -1,5 +1,4 @@
 <Qucs Dataset>
-default plugins: ignored
 M d g s b mynmos l=l w=w m=1 temp=temp 
                              ^ ? spice_mos.M: bad parameter temp ignored
 M d g s b mypmos l=l w=w m=1 temp=temp 
@@ -17,31 +16,30 @@ Switch:S3 gnd _ ... "1e12" Temp="26.85" MaxDuration="1e-6" Transition="splin
 Switch:S3 gnd _ ...  MaxDuration="1e-6" Transition="spline" 
                                         ^ ? S3: bad parameter Transition ignored
 Gnucap   System status
-iterations: op=0, dc=0, tran=57, fourier=0, total=77
-transient timesteps: accepted=19, rejected=1, total=20
+iterations: op=0, dc=0, tran=58, fourier=0, total=154
+transient timesteps: accepted=36, rejected=2, total=38
 transient timesteps: accepted=0, rejected=0, total=0
 nodes: user=5, subckt=2, model=0, total=7
 dctran density=30.6%, ac density=30.6%
 
-<indep time 19>
+<indep time 18>
  0.
- 10.E-6
- 20.E-6
- 36.33333E-6
+ 2.E-12
+ 9.E-12
+ 25.93E-9
  100.E-6
  100.E-6
  100.E-6
- 147.3684E-6
- 194.7368E-6
+ 150.E-6
  200.E-6
  200.E-6
  200.E-6
- 211.1111E-6
- 219.7802E-6
- 248.6773E-6
+ 240.E-6
+ 280.E-6
+ 340.E-6
  400.E-6
- 688.273E-6
- 844.1365E-6
+ 670.9953E-6
+ 835.4976E-6
  0.001
 </indep>
 <dep _net0.Vt time>
@@ -51,7 +49,6 @@ dctran density=30.6%, ac density=30.6%
  3.673988
  3.673988
  3.673988
- 15.E-15
  15.E-15
  15.E-15
  15.E-15
@@ -72,7 +69,6 @@ dctran density=30.6%, ac density=30.6%
  3.673988
  3.673988
  3.673988
- 31.E-15
  31.E-15
  31.E-15
  31.E-15
@@ -105,7 +101,6 @@ dctran density=30.6%, ac density=30.6%
  3.7
  3.7
  3.7
- 3.7
 </dep>
 <dep _net3.Vt time>
  3.686994
@@ -114,7 +109,6 @@ dctran density=30.6%, ac density=30.6%
  3.686994
  3.686994
  3.686994
- 1.85
  1.85
  1.85
  1.85
@@ -147,7 +141,6 @@ dctran density=30.6%, ac density=30.6%
  0.
  0.
  0.
- 0.
 </dep>
 <dep Pr1.Vt time>
  3.686994
@@ -160,6 +153,85 @@ dctran density=30.6%, ac density=30.6%
  1.85
  1.85
  1.85
+ 3.674169
+ 3.674169
+ 3.674169
+ 3.674169
+ 3.674169
+ 3.7
+ 3.7
+ 3.7
+</dep>
+<dep _net0.Vt time>
+ 3.673988
+ 3.673988
+ 3.673988
+ 3.673988
+ 3.673988
+ 3.673988
+ 15.E-15
+ 15.E-15
+ 15.E-15
+ 15.E-15
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+</dep>
+<dep _net1.Vt time>
+ 3.673988
+ 3.673988
+ 3.673988
+ 3.673988
+ 3.673988
+ 3.673988
+ 31.E-15
+ 31.E-15
+ 31.E-15
+ 31.E-15
+ 3.648339
+ 3.648339
+ 3.648339
+ 3.648339
+ 3.648339
+ 3.7
+ 3.7
+ 3.7
+</dep>
+<dep _net2.Vt time>
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+ 3.7
+</dep>
+<dep _net3.Vt time>
+ 3.686994
+ 3.686994
+ 3.686994
+ 3.686994
+ 3.686994
+ 3.686994
+ 1.85
+ 1.85
+ 1.85
  1.85
  3.674169
  3.674169
@@ -169,4 +241,24 @@ dctran density=30.6%, ac density=30.6%
  3.7
  3.7
  3.7
+</dep>
+<dep _net4.Vt time>
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
+ 0.
 </dep>
